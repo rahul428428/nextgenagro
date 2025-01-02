@@ -1,100 +1,84 @@
 {
   "Header": {
-    "title": "We are a Landing Page",
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed commodo nibh ante facilisis bibendum."
+    "title": "Nurturing Nature for greener tommorow",
+    "paragraph": "Premium Organic Fertilizers for Thriving Crops and Greener Landscapes."
   },
   "About": {
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "paragraph": "We are NextGen Agro, a Indian company rooted in the tradition of sustainable agriculture. Our journey began with a simple yet profound vision: to transform farming practices and green initiatives worldwide by offering superior organic solutions. With decades of expertise and a commitment to innovation, we have grown into a trusted name in the industry, serving not only the agricultural heartlands of India but also partnering with clients across many countries",
     "Why": [
-      "Lorem ipsum dolor",
-      "Tempor incididunt",
-      "Lorem ipsum dolor",
-      "Incididunt ut labore"
+      "High-Quality Organic Fertilizers",
+      "Sustainable Practices",
+      "Extensive Product Range",
+      "Trusted by Clients Worldwide"
     ],
     "Why2": [
-      "Aliquip ex ea commodo",
-      "Lorem ipsum dolor",
-      "Exercitation ullamco",
-      "Lorem ipsum dolor"
+      "Commited to Growth",
+      "Focus on Health and Safety",
+      "Prompt Delivery",
+      "Affordable pricing"
     ]
   },
   "Gallery": [
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/01-large.jpg",
-      "smallImage": "img/portfolio/01-small.jpg"
+      "largeImage": "img/portfolio/gallery1.jpeg",
+      "smallImage": "img/portfolio/gallery1.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/02-large.jpg",
-      "smallImage": "img/portfolio/02-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery2.jpeg",
+      "smallImage": "img/portfolio/gallery2.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/03-large.jpg",
-      "smallImage": "img/portfolio/03-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery3.jpeg",
+      "smallImage": "img/portfolio/gallery3.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/04-large.jpg",
-      "smallImage": "img/portfolio/04-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery11.jpeg",
+      "smallImage": "img/portfolio/gallery11.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/05-large.jpg",
-      "smallImage": "img/portfolio/05-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery10.jpeg",
+      "smallImage": "img/portfolio/gallery10.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/06-large.jpg",
-      "smallImage": "img/portfolio/06-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery6.jpeg",
+      "smallImage": "img/portfolio/gallery6.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/07-large.jpg",
-      "smallImage": "img/portfolio/07-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery7.jpeg",
+      "smallImage": "img/portfolio/gallery7.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/08-large.jpg",
-      "smallImage": "img/portfolio/08-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery8.jpeg",
+      "smallImage": "img/portfolio/gallery8.jpeg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/09-large.jpg",
-      "smallImage": "img/portfolio/09-small.jpg"
+      
+      "largeImage": "img/portfolio/gallery9.jpeg",
+      "smallImage": "img/portfolio/gallery9.jpeg"
     }
   ],
   "Services": [
     {
-      "icon": "fa fa-wordpress",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "img/services/Picture5.png",
+      "name": "Organic fertilizers",
+      "text": "Boost plant growth with our all-natural organic fertilizers, designed to enrich soil and improve crop yield without harmful chemicals."
     },
     {
-      "icon": "fa fa-cart-arrow-down",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "img/services/Picture6.png",
+      "name": "Liquid Organic fertilizers",
+      "text": "Our liquid organic fertilizers provide fast-acting nutrients, enhancing plant health and promoting vibrant growth with a sustainable approach."
     },
     {
-      "icon": "fa fa-cloud-download",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-language",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-plane",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-pie-chart",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "img/services/Picture7.png",
+      "name": "Organo-mineral fertilizers",
+      "text": "Enhance soil fertility with our eco-friendly liquid organic fertilizers, offering an efficient and easy way to nourish your plants naturally."
     }
   ],
   "Testimonials": [
@@ -131,54 +115,39 @@
   ],
   "Team": [
     {
-      "img": "img/team/01.jpg",
-      "name": "John Doe",
-      "job": "Director"
+      "img": "img/team/saheba.jpeg",
+      "name": "Saheba",
+      "job": "Founder"
     },
     {
-      "img": "img/team/02.jpg",
-      "name": "Mike Doe",
-      "job": "Senior Designer"
-    },
-    {
-      "img": "img/team/03.jpg",
-      "name": "Jane Doe",
-      "job": "Senior Designer"
-    },
-    {
-      "img": "img/team/04.jpg",
-      "name": "Karen Doe",
-      "job": "Project Manager"
+      "img": "img/team/rahulportrain.jpeg",
+      "name": "Rahul",
+      "job": "Co-Founder"
     }
   ],
   "Contact": {
-    "address": "4321 California St, San Francisco, CA 12345 ",
-    "phone": "+1 123 456 1234",
-    "email": "info@company.com",
+ 
+    "phone": "+919260924859",
+    "email": "writesaheba@gmail.com",
     "facebook": "fb.com",
     "twitter": "twitter.com",
     "youtube": "youtube.com"
   },
   "Features": [
     {
-      "icon": "fa fa-comments-o",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+      "icon": "img/features/Picture1.png",
+      "title": "Soil structure",
+      "text": "Enhances soil porosity and water retention, creating a healthier foundation for crops."
     },
     {
-      "icon": "fa fa-bullhorn",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+      "icon": "img/features/Picture2.png",
+      "title": "Vermiphilic",
+      "text": "Encourages the growth of beneficial microorganisms that improve soil fertility."
     },
     {
-      "icon": "fa fa-group",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    },
-    {
-      "icon": "fa fa-magic",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+      "icon": "img/features/Picture3.png",
+      "title": "Sustainable",
+      "text": "Supports long-term agricultural productivity without depleting natural resources."
     }
   ]
 }

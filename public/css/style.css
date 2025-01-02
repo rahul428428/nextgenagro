@@ -208,7 +208,7 @@ a:focus,
   display: table;
   width: 100%;
   padding: 0;
-  background: url(../img/intro-bg.jpg) center center no-repeat;
+  background: url(../img/farm.jpg) center center no-repeat;
   background-color: #e5e5e5;
   -webkit-background-size: cover;
   -moz-background-size: cover;
@@ -246,7 +246,7 @@ header .intro-text {
 }
 /* Features Section */
 #features {
-  background: #f6f6f6;
+  
 }
 #features i.fa {
   font-size: 38px;
@@ -260,6 +260,29 @@ header .intro-text {
   background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
   box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.05);
 }
+
+.feature-icon {
+  width: 200px; /* Adjust the width of the image */
+  height: 200px; /* Adjust the height of the image */
+  margin-bottom: 15px;
+  object-fit: contain; /* Ensures the image fits well within its dimensions */
+}
+
+.feature-item {
+  margin-bottom: 20px;
+}
+
+.feature-item h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  font-size: 16px;
+  color: #777;
+}
+
+
 /* About Section */
 #about {
   padding: 100px 0;
@@ -308,6 +331,30 @@ header .intro-text {
   margin: 30px 0;
 }
 /* Services Section */
+
+.service-icon {
+  width: 240px; /* Adjust the width */
+  height: 240px; /* Adjust the height */
+  object-fit: cover; /* Ensures the image fits well without distortion */
+  border-radius: 50%; 
+  margin-bottom: 15px; /* Adds spacing below the image */
+}
+
+.service-item {
+  margin-bottom: 30px; /* Adds spacing between services */
+}
+
+.service-desc h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-desc p {
+  font-size: 16px;
+  color: #777;
+}
+
+
 #services {
   padding: 100px 0;
   background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
@@ -601,6 +648,181 @@ label {
 
 @media (max-width: 768px) {
   #about img {
-    margin: 50px 0;
+    margin: 2% 5% 15% 20%;
+  }
+  #about h3 {
+    font-size: 22px;
+    margin: 2% 5% 2% 30%;
+  }
+  #about h2 {
+    position: relative;
+    /* margin-bottom: 15px; */
+    margin: 2% 5% 2% 30%;
+    padding-bottom: 15px;
+  }
+  #about h2::after {
+    position: absolute;
+    content: "";
+    background: linear-gradient(to right, #5ca9fb 0%, #6372ff 100%);
+    height: 4px;
+    width: 60px;
+    bottom: 0;
+    left: 0;
+    /* margin: 2% 5% 2% 30%; */
+  }
+  #about .about-text li {
+    /* margin: 2% 5% 2% 30%; */
+    list-style: none;
+    padding: 0;
+  }
+  #about .about-text li:before {
+    content: "\f00c";
+    font-family: "FontAwesome";
+    margin: 2% 5% 2% 30%;
+    color: #5ca9fb;
+    font-size: 11px;
+    font-weight: 300;
+    padding-right: 8px;
+  }
+  #about img {
+    width: 520px;
+    /* margin-top: 10px; */
+    
+    background: #fff;
+    border-right: 0;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.06);
+  }
+  #about p {
+    line-height: 24px;
+    /* margin: 30px 0; */
+    margin: 2% 5% 2% 30%;
+  }
+  
+
+
+  #features {
+  
+    margin: 2% 5% 2% 28%;
+  }
+  #features i.fa {
+    font-size: 38px;
+    margin: 2% 5% 2% 30%;
+    transition: all 0.5s;
+    color: #fff;
+    width: 100px;
+    height: 100px;
+    padding: 30px 0;
+    border-radius: 50%;
+    background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .feature-icon {
+    width: 200px; /* Adjust the width of the image */
+    height: 200px; /* Adjust the height of the image */
+    margin-bottom: 15px;
+    object-fit: contain; /* Ensures the image fits well within its dimensions */
+  }
+  
+  .feature-item {
+    margin-bottom: 20px;
+  }
+  
+  .feature-item h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .feature-item p {
+    font-size: 16px;
+    color: #777;
+  }
+
+  .service-icon {
+    width: 240px; /* Adjust the width */
+    height: 240px; /* Adjust the height */
+    object-fit: cover; /* Ensures the image fits well without distortion */
+    border-radius: 50%; 
+    margin-bottom: 15px /* 
+  }
+  
+  .service-item {
+    margin-bottom: 30px; /* Adds spacing between services */
+  }
+  
+  .service-desc h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .service-desc p {
+    font-size: 16px;
+    color: #777;
+  }
+  
+  
+  #services {
+    padding: 5px 0;
+    margin: 2% 5% 2% 25%;
+    background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+    color: #fff;
+  }
+  #services .service-desc {
+    margin: 10px 10px 20px;
+  }
+  #services h2 {
+    color: #fff;
+  }
+  #services .section-title h2::after {
+    position: absolute;
+    content: "";
+    background: rgba(255, 255, 255, 0.3);
+    height: 4px;
+    width: 60px;
+    bottom: 0;
+    margin-left: -30px;
+    left: 50%;
+  }
+  #services i.fa {
+    font-size: 42px;
+    width: 120px;
+    height: 120px;
+    padding: 40px 0;
+    background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+    border-radius: 50%;
+    color: #fff;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.05);
+  }
+  #services h3 {
+    font-weight: 500;
+    padding: 5px 0;
+    color: #fff;
+  }
+  #services p {
+    color: rgba(255, 255, 255, 0.75);
+  }
+  #services .service-desc {
+    margin-bottom: 40px;
+  }
+  
+
+  #portfolio {
+    margin: 2% 5% 2% 25%;
+    padding: 100px 0;
+  }
+
+  #team {
+    margin: 2% 5% 2% 25%;
+    padding: 100px 0;
+  }
+
+
+  #contact  {
+    margin: 2% 1% 1% 25%;
+   
+  }
+  
+  #footer {
+    margin: 2% 5% 2% 25%;
   }
 }
