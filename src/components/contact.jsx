@@ -154,9 +154,9 @@ export const Contact = (props) => {
         <div className="container text-center">
           <p>
             &copy; 2024 NextGenAgro Developed by{" "}
-            {/* <a href="http://www.templatewire.com" rel="nofollow"> */}
+          
               Rahul 
-            {/* </a> */}
+            
           </p>
         </div>
       </div>
