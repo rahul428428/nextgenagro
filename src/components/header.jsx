@@ -8,10 +8,9 @@ export const Header = (props) => {
           <div className="container">
             <div className="row">
               <div className="col-md-8 col-md-offset-2 intro-text">
-                <h1>
-                  {props.data ? props.data.title : "Loading"}
-                  <span></span>
-                </h1>
+              <p style={{ color: "white", fontSize: "35px" ,lineHeight: "1.6" }}>
+  {props.data ? props.data.title : "Loading"}
+</p>
                 <p>{props.data ? props.data.paragraph : "Loading"}</p>
                 <a
                   href="#features"

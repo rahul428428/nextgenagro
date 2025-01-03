@@ -1,43 +1,53 @@
 import React from "react";
+import { Container, Grid, Typography, List, ListItem, Box } from "@mui/material";
 
 export const About = (props) => {
   return (
-    <div id="about">
-      <div className="container">
-        <div className="row">
-          <div className="col-xs-12 col-md-6">
-            {" "}
-            <img src="img/about.png" style={{ width: "350px", height: "350px" }}  className="img-responsive" alt="" />{" "}
-          </div>
-          <div className="col-xs-12 col-md-6">
-            <div className="about-text">
-              <h2>About Us</h2>
-              <p>{props.data ? props.data.paragraph : "loading..."}</p>
-              <h3>Why Choose Us?</h3>
-              <div className="list-style">
-                <div className="col-lg-6 col-sm-6 col-xs-12">
-                  <ul>
+    <Box id="about" py={6}>
+      <Container>
+        <Grid container spacing={4}>
+          <Grid item xs={12} md={6}>
+            <img
+              src="img/about.png"
+              alt="About Us"
+              style={{ width: "100%", maxWidth: "350px", height: "auto" }}
+            />
+          </Grid>
+          <Grid item xs={12} md={6}>
+            <Box>
+              <Typography variant="h4" gutterBottom>
+                About Us
+              </Typography>
+              <Typography variant="body1" paragraph>
+                {props.data ? props.data.paragraph : "loading..."}
+              </Typography>
+              <Typography variant="h5" gutterBottom>
+                Why Choose Us?
+              </Typography>
+              <Grid container spacing={2}>
+                <Grid item xs={12} sm={6}>
+                  <List>
                     {props.data
                       ? props.data.Why.map((d, i) => (
-                          <li key={`${d}-${i}`}>{d}</li>
+                          <ListItem key={`${d}-${i}`}>{d}</ListItem>
                         ))
-                      : "loading"}
-                  </ul>
-                </div>
-                <div className="col-lg-6 col-sm-6 col-xs-12">
-                  <ul>
+                      : "loading..."}
+                  </List>
+                </Grid>
+                <Grid item xs={12} sm={6}>
+                  <List>
                     {props.data
                       ? props.data.Why2.map((d, i) => (
-                          <li key={`${d}-${i}`}> {d}</li>
+                          <ListItem key={`${d}-${i}`}>{d}</ListItem>
                         ))
-                      : "loading"}
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+                      : "loading..."}
+                  </List>
+                </Grid>
+              </Grid>
+            </Box>
+          </Grid>
+        </Grid>
+      </Container>
+    </Box>
   );
 };
